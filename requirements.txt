@@ -1,0 +1,11 @@
+playwright
+pandas
+python-dotenv
+beautifulsoup4
+rich
+pypdf
+python-docx
+pdf2docx
+docx2pdf
+requests
+google-genai

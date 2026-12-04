@@ -1,0 +1,2 @@
+recruiter_name,recruiter_email,role,post_url,candidate,email_sent_status,timestamp,subject,message_id,followup_count,last_followup_at,replied
+John Smith,john.smith@example.com,Python Developer,https://example.com/job/1,Alex Johnson,DRAFT,2026-12-04T21:34:15,Candidate Submission - Python Developer,,0,,No

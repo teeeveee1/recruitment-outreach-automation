@@ -1,0 +1,25 @@
+ALEX JOHNSON
+Python Developer
+Dallas, Texas
+
+PROFESSIONAL SUMMARY
+Results-driven Python Developer with 3 years of professional experience specializing in backend development, database management, and building robust REST APIs. Local to Dallas, Texas and immediately available for contract opportunities.
+
+TECHNICAL SKILLS
+- Programming Languages: Python
+- Frameworks & Libraries: Django, Flask
+- Databases & Query Languages: SQL
+- Architecture & Services: REST APIs
+- Version Control & Tools: Git
+
+PROJECT EXPERIENCE
+1. Employee Management System
+- Developed a scalable backend application utilizing Python and Django to efficiently manage and process employee records.
+- Designed and implemented secure REST APIs to support frontend integration and data retrieval.
+
+2. Inventory Management System
+- Built a database-driven backend application using Python and SQL to track and optimize inventory levels.
+- Managed database queries and data structures to ensure high performance and data integrity.
+
+EDUCATION
+Bachelor of Computer Applications
